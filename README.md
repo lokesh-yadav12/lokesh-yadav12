@@ -66,6 +66,16 @@ I work across the **full stack**, enjoy solving **DSA problems**, and build **AI
 
 ## 💼 Projects
 
+### 🛒 ClothNest
+**Scalable microservices-based e-commerce platform**  
+🔹 Kafka + Redis Streams  
+🔹 AWS EKS + CI/CD  
+🔹 Handles **10K+ concurrent users**
+
+🔗 https://cloth-nest-iota.vercel.app/
+
+---
+
 ### 🌾 FarmStack AI
 **AI-powered crop disease detection platform**  
 🔹 CNN model with **90%+ accuracy** on **54K+ images**  
@@ -81,15 +91,6 @@ I work across the **full stack**, enjoy solving **DSA problems**, and build **AI
 
 🔗 https://blog-app-taupe-beta.vercel.app/
 
----
-
-### 🛒 ClothNest
-**Scalable microservices-based e-commerce platform**  
-🔹 Kafka + Redis Streams  
-🔹 AWS EKS + CI/CD  
-🔹 Handles **10K+ concurrent users**
-
-🔗 https://cloth-nest-iota.vercel.app/
 
 ---
 

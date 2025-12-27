@@ -1,76 +1,84 @@
-<h1 align="center">Hi 👋, I'm Lokesh Kumar</h1>
-<h3 align="center">Full Stack Developer | AI/ML Enthusiast | Problem Solver</h3>
+Hi there, I'm Lokesh Kumar! 👋  
+🔹 Full Stack Developer | DSA Enthusiast | AI/ML Enthusiast | Problem Solver  
 
-<p align="center">
-  <a href="https://linkedin.com/in/lokesh-kumar-0a7522271">LinkedIn</a> •
-  <a href="mailto:lokesh916635@gmail.com">Email</a> •
-  <a href="https://github.com/lokesh-yadav12">GitHub</a>
-</p>
+Welcome to my GitHub profile! I'm a B.Tech Computer Science student at **Indian Institute of Information Technology, Kottayam (IIIT-K)** with a strong passion for building **scalable, production-ready applications**.  
+I enjoy working across the full stack — from crafting smooth user interfaces to designing robust backend systems and deploying AI-powered solutions.
 
 ---
 
-## 🚀 About Me
-- 🎓 B.Tech CSE @ IIIT Kottayam (CGPA: 8.0)
-- 💻 Full Stack Developer (MERN + Next.js)
-- 🤖 AI/ML + System Design + DSA focused
-- 🏆 3⭐ CodeChef | 350+ LeetCode
-- 🔥 Building **production-grade**, scalable apps
+📫 Get in Touch  
+Portfolio: http://portfolio-lqaa.vercel.app/ 
+Email: lokesh916635@gmail.com  
+LinkedIn: https://www.linkedin.com/in/lokesh-kumar-0a7522271/  
+GitHub: https://github.com/lokesh-yadav12  
 
 ---
 
-## 🛠 Tech Stack
-**Frontend:** React, Next.js 15, Tailwind CSS, Redux  
-**Backend:** Node.js, Express, FastAPI  
-**Databases:** MongoDB, PostgreSQL, MySQL, Redis  
-**AI/ML:** TensorFlow, CNN, ML Pipelines  
-**DevOps:** Docker, AWS, Kubernetes, CI/CD  
-**Tools:** Git, GitHub Actions, Vercel
+👨‍💻 Tech Stack  
+C C++ Java Python JavaScript SQL HTML CSS  
 
 ---
 
-## 🚀 Featured Projects
-### 🌾 FarmStack AI
-AI-powered crop disease detection platform  
-🔹 CNN model (90%+ accuracy, 54K images)  
-🔹 Real-time disease detection + AI chatbot  
-🔹 Dockerized + Redis caching  
-
-👉 Live: https://your-link  
-👉 Repo: https://github.com/...
+🚀 Frameworks, Tools, and Databases  
+React Next.js Node.js Express.js FastAPI  
+Tailwind CSS Redux Framer Motion  
+MongoDB PostgreSQL MySQL Redis  
+Docker Kubernetes AWS Git GitHub Actions  
+TensorFlow Prisma Clerk Cloudinary JWT Axios  
 
 ---
 
-### 📝 Blog App (Next.js 15)
-Modern blogging platform with Clerk auth  
-🔹 RSC + Prisma + PostgreSQL  
-🔹 Rich text editor, likes, comments  
+💼 Projects  
 
-👉 Live: https://blog-app-taupe-beta.vercel.app/
+🌾 **FarmStack AI – AI-Powered Crop Disease Detection Platform**  
+**Tech Stack:** React, Tailwind CSS, FastAPI, MongoDB, Redis, TensorFlow, Docker  
 
----
-
-### 🛒 ClothNest (E-Commerce)
-Microservices-based scalable platform  
-🔹 Kafka + Redis Streams  
-🔹 AWS EKS + CI/CD  
-
-👉 Live: https://cloth-nest-iota.vercel.app/
+- Developed a full-stack AI system for crop disease detection using CNN models with **90%+ accuracy** on **54,000+ plant images** across 38 disease classes  
+- Implemented real-time disease prediction, treatment recommendations, weather integration, analytics dashboard, and AI chatbot  
+- Built a production-grade ML pipeline with Dockerized deployment and Redis caching for low-latency inference  
 
 ---
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lokesh-yadav12&show_icons=true&theme=radical" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lokesh-yadav12&theme=radical" />
-</p>
+📝 **Blog App – Modern Blogging Platform**  
+**Tech Stack:** Next.js 15, TypeScript, PostgreSQL, Prisma, Clerk, Cloudinary  
+
+- Engineered a full-stack blogging platform using React Server Components and secure authentication  
+- Implemented rich text editor, real-time likes/comments, and Web Share API  
+- Achieved **35% faster load times** and improved user engagement by **40%**  
+
+🔗 Live: https://blog-app-taupe-beta.vercel.app/  
 
 ---
 
-## 🧠 Competitive Programming
-- ⭐ CodeChef 3-star (1610+)
-- 🔥 LeetCode 350+ problems
-- 🏅 Global Rank 260 (Starters)
+🛒 **ClothNest – Scalable E-Commerce Platform**  
+**Tech Stack:** React, Node.js, Express.js, MongoDB, Kafka, Redis, Docker, AWS EKS  
+
+- Designed a microservices-based architecture with event-driven workflows  
+- Integrated real-time inventory tracking using Kafka and Redis Streams  
+- Deployed on AWS EKS with CI/CD pipelines, handling **10,000+ concurrent users**  
+
+🔗 Live: https://cloth-nest-iota.vercel.app/  
 
 ---
 
-💡 *“I love building things that scale and solve real problems.”*
+🏆 Achievements and Competitive Programming  
+
+- ⭐ **CodeChef 3-Star** (Max Rating: 1610+)  
+- 🌍 Global Rank **260** in CodeChef Starters Division 3  
+- 🧠 Solved **350+ LeetCode problems** with 100+ day active streak  
+- 🏅 Finalist – **Smart India Hackathon (SIH)** & HackOverflow Hackathon  
+
+---
+
+🌱 Currently Learning and Exploring  
+
+I'm continuously improving my skills in **AI/ML, system design, and advanced data structures**.  
+Currently focused on:  
+
+- Building end-to-end AI/ML pipelines  
+- Optimizing large-scale backend systems  
+- Advanced DSA and competitive programming in C++  
+
+---
+
+✨ *I love building systems that scale, solve real problems, and make an impact.*

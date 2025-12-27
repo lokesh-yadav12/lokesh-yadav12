@@ -1,84 +1,113 @@
-Hi there, I'm Lokesh Kumar! 👋  
-🔹 Full Stack Developer | DSA Enthusiast | AI/ML Enthusiast | Problem Solver  
+<h1 align="center">Hi there, I'm Lokesh Kumar 👋</h1>
 
-Welcome to my GitHub profile! I'm a B.Tech Computer Science student at **Indian Institute of Information Technology, Kottayam (IIIT-K)** with a strong passion for building **scalable, production-ready applications**.  
-I enjoy working across the full stack — from crafting smooth user interfaces to designing robust backend systems and deploying AI-powered solutions.
+<p align="center">
+  <b>Full Stack Developer</b> • <b>DSA Enthusiast</b> • <b>AI/ML Enthusiast</b> • <b>Problem Solver</b>
+</p>
 
----
-
-📫 Get in Touch  
-Portfolio: http://portfolio-lqaa.vercel.app/ 
-Email: lokesh916635@gmail.com  
-LinkedIn: https://www.linkedin.com/in/lokesh-kumar-0a7522271/  
-GitHub: https://github.com/lokesh-yadav12  
-
----
-
-👨‍💻 Tech Stack  
-C C++ Java Python JavaScript SQL HTML CSS  
-
----
-
-🚀 Frameworks, Tools, and Databases  
-React Next.js Node.js Express.js FastAPI  
-Tailwind CSS Redux Framer Motion  
-MongoDB PostgreSQL MySQL Redis  
-Docker Kubernetes AWS Git GitHub Actions  
-TensorFlow Prisma Clerk Cloudinary JWT Axios  
+<p align="center">
+  <a href="http://portfolio-lqaa.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="mailto:lokesh916635@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/lokesh-kumar-0a7522271/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/lokesh-yadav12">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
-💼 Projects  
-
-🌾 **FarmStack AI – AI-Powered Crop Disease Detection Platform**  
-**Tech Stack:** React, Tailwind CSS, FastAPI, MongoDB, Redis, TensorFlow, Docker  
-
-- Developed a full-stack AI system for crop disease detection using CNN models with **90%+ accuracy** on **54,000+ plant images** across 38 disease classes  
-- Implemented real-time disease prediction, treatment recommendations, weather integration, analytics dashboard, and AI chatbot  
-- Built a production-grade ML pipeline with Dockerized deployment and Redis caching for low-latency inference  
+### 🚀 About Me
+I'm a **B.Tech CSE student at IIIT Kottayam** who loves building **scalable, production-grade applications**.  
+I work across the **full stack**, enjoy solving **DSA problems**, and build **AI-powered systems** that create real-world impact.
 
 ---
 
-📝 **Blog App – Modern Blogging Platform**  
-**Tech Stack:** Next.js 15, TypeScript, PostgreSQL, Prisma, Clerk, Cloudinary  
-
-- Engineered a full-stack blogging platform using React Server Components and secure authentication  
-- Implemented rich text editor, real-time likes/comments, and Web Share API  
-- Achieved **35% faster load times** and improved user engagement by **40%**  
-
-🔗 Live: https://blog-app-taupe-beta.vercel.app/  
-
----
-
-🛒 **ClothNest – Scalable E-Commerce Platform**  
-**Tech Stack:** React, Node.js, Express.js, MongoDB, Kafka, Redis, Docker, AWS EKS  
-
-- Designed a microservices-based architecture with event-driven workflows  
-- Integrated real-time inventory tracking using Kafka and Redis Streams  
-- Deployed on AWS EKS with CI/CD pipelines, handling **10,000+ concurrent users**  
-
-🔗 Live: https://cloth-nest-iota.vercel.app/  
+## 🧠 Programming Languages
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-004482?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+</p>
 
 ---
 
-🏆 Achievements and Competitive Programming  
-
-- ⭐ **CodeChef 3-Star** (Max Rating: 1610+)  
-- 🌍 Global Rank **260** in CodeChef Starters Division 3  
-- 🧠 Solved **350+ LeetCode problems** with 100+ day active streak  
-- 🏅 Finalist – **Smart India Hackathon (SIH)** & HackOverflow Hackathon  
+## ⚙️ Frameworks, Tools & Databases
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-404D59?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge"/>
+  <br/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <br/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+</p>
 
 ---
 
-🌱 Currently Learning and Exploring  
+## 💼 Projects
 
-I'm continuously improving my skills in **AI/ML, system design, and advanced data structures**.  
-Currently focused on:  
-
-- Building end-to-end AI/ML pipelines  
-- Optimizing large-scale backend systems  
-- Advanced DSA and competitive programming in C++  
+### 🌾 FarmStack AI
+**AI-powered crop disease detection platform**  
+🔹 CNN model with **90%+ accuracy** on **54K+ images**  
+🔹 Real-time prediction, AI chatbot & analytics  
+🔹 Dockerized ML pipeline with Redis caching  
 
 ---
 
-✨ *I love building systems that scale, solve real problems, and make an impact.*
+### 📝 Blog App
+**Next.js 15 full-stack blogging platform**  
+🔹 RSC + Prisma + Clerk authentication  
+🔹 35% faster load time, 40% engagement boost  
+
+🔗 https://blog-app-taupe-beta.vercel.app/
+
+---
+
+### 🛒 ClothNest
+**Scalable microservices-based e-commerce platform**  
+🔹 Kafka + Redis Streams  
+🔹 AWS EKS + CI/CD  
+🔹 Handles **10K+ concurrent users**
+
+🔗 https://cloth-nest-iota.vercel.app/
+
+---
+
+## 🏆 Achievements
+<p>
+  <img src="https://img.shields.io/badge/CodeChef-3⭐%20(1610+)-brown?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/LeetCode-350%2B-orange?style=for-the-badge&logo=leetcode"/>
+  <img src="https://img.shields.io/badge/SIH-Finalist-blue?style=for-the-badge"/>
+</p>
+
+---
+
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=lokesh-yadav12&show_icons=true&theme=radical"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=lokesh-yadav12&theme=radical"/>
+</p>
+
+---
+
+✨ <i>I love building systems that scale, solve real problems, and make an impact.</i>

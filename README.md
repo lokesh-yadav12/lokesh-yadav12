@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="http://portfolio-lqaa.vercel.app/">
+  <a href="https://lokesh-portfolio-lake.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="mailto:lokesh916635@gmail.com">
